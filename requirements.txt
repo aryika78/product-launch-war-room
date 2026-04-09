@@ -1,0 +1,25 @@
+# LangGraph + LangChain — our orchestration framework
+# LangGraph: builds the workflow graph (which agent runs when, loops, conditions)
+# LangChain: connects to LLMs, defines tools, manages prompts
+langgraph>=0.4.0
+langchain>=0.3.0
+langchain-openai>=0.3.0
+
+# OpenAI — the LLM provider (GPT-4.1-mini and GPT-4.1-nano)
+openai>=1.60.0
+
+# Data analysis
+pandas>=2.2.0          # DataFrames — like Excel tables in Python
+scipy>=1.14.0          # Scientific computing — we use it for z-score anomaly detection
+numpy>=1.26.0          # Number crunching — pandas depends on this
+
+# Sentiment analysis
+nltk>=3.9.0            # Natural Language Toolkit — we use VADER for sentiment
+
+# Visualization
+plotly>=5.24.0         # Interactive charts (better than matplotlib for dashboards)
+streamlit>=1.40.0      # Web dashboard — turns Python scripts into web apps
+
+# Utilities
+python-dotenv>=1.0.0   # Loads API keys from .env file (so we never hardcode secrets)
+pydantic>=2.0.0        # Data validation — ensures our data structures are correct

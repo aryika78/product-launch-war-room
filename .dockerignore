@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+output/
+.git/
+*.pyc
+.gitignore
+.dockerignore
