@@ -1,5 +1,5 @@
 """
-Metric analysis tools — real statistical analysis using pandas and scipy.
+Metric analysis tools - real statistical analysis using pandas and scipy.
 
 WHY we use actual math instead of asking the LLM:
 - LLMs can hallucinate numbers. A z-score calculation CANNOT lie.
@@ -9,7 +9,7 @@ WHY we use actual math instead of asking the LLM:
 WHAT'S A Z-SCORE?
 Imagine you have test scores: [70, 72, 68, 71, 95]
 The average is ~75. Most scores are close to 75.
-95 is FAR from the average — its z-score would be high (~2.5).
+95 is FAR from the average - its z-score would be high (~2.5).
 A z-score > 2 means "this value is unusually far from normal" = ANOMALY.
 """
 

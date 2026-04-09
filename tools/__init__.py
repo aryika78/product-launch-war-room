@@ -1,5 +1,5 @@
 """
-Tools module — real Python functions that agents call programmatically.
+Tools module - real Python functions that agents call programmatically.
 
 Agents are the "thinkers" (they reason using LLMs).
 Tools are the "doers" (they crunch numbers, analyze data using actual code).

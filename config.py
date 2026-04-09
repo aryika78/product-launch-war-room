@@ -4,7 +4,7 @@ Configuration for the War Room multi-agent system.
 WHY this file exists:
 - Centralizes all settings in one place (LLM models, thresholds, file paths)
 - If you want to change the model or a threshold, you change it HERE, not in 20 files
-- Loads API keys from environment variables (never hardcoded — security best practice)
+- Loads API keys from environment variables (never hardcoded - security best practice)
 
 AZURE vs REGULAR OPENAI:
 - Regular OpenAI: you just pass model name + API key
@@ -23,7 +23,7 @@ AZURE_OPENAI_API_KEY = os.getenv("AZURE_OPENAI_API_KEY")
 AZURE_OPENAI_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT")
 AZURE_OPENAI_API_VERSION = os.getenv("AZURE_OPENAI_API_VERSION", "2025-01-01-preview")
 
-# Deployment names — in Azure, you deploy a model and give it a name
+# Deployment names - in Azure, you deploy a model and give it a name
 # These names should match what you set up in Azure Portal
 DEPLOYMENT_MAIN = os.getenv("DEPLOYMENT_MAIN", "gpt-4.1-mini")    # Smart model for agents
 DEPLOYMENT_LIGHT = os.getenv("DEPLOYMENT_LIGHT", "gpt-4.1-nano")  # Light model for tools

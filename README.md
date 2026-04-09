@@ -1,4 +1,4 @@
-# Product Launch War Room — Multi-Agent Decision System
+# Product Launch War Room - Multi-Agent Decision System
 
 A multi-agent system built with **LangGraph** that simulates a cross-functional war room during a product launch. Multiple AI agents analyze metrics and user feedback, debate the situation, and produce a structured launch decision: **Proceed / Pause / Roll Back**.
 
@@ -110,7 +110,7 @@ DEPLOYMENT_LIGHT=gpt-4.1-nano
 # Run the multi-agent war room (CLI)
 python main.py
 
-# Run with ambiguous data (volatile metrics, mixed feedback — tests debate loop)
+# Run with ambiguous data (volatile metrics, mixed feedback - tests debate loop)
 python main.py --scenario ambiguous
 
 # Launch the Streamlit dashboard (after running main.py)
@@ -154,15 +154,15 @@ After running `python main.py`, the following files are generated:
 
 The system uses realistic mock data simulating a feature launch:
 
-- **Metrics** (`data/metrics.csv`): 10-day time series for 8 metrics (DAU, crash rate, retention, etc.). Feature launches on Day 5 — some metrics improve (DAU, adoption), others degrade (crash rate, latency).
+- **Metrics** (`data/metrics.csv`): 10-day time series for 8 metrics (DAU, crash rate, retention, etc.). Feature launches on Day 5 - some metrics improve (DAU, adoption), others degrade (crash rate, latency).
 - **User Feedback** (`data/user_feedback.json`): 35 entries with mixed sentiment across multiple channels (in-app, support, twitter, app-store).
 - **Release Notes** (`data/release_notes.md`): Feature description, known issues, monitoring thresholds.
 
 ## Traceability
 
 Agent traces are available in two places:
-1. **Console output** — real-time logs while the system runs
-2. **`output/trace.log`** — persistent log file with timestamped agent steps and tool calls
+1. **Console output** - real-time logs while the system runs
+2. **`output/trace.log`** - persistent log file with timestamped agent steps and tool calls
 
 Each log entry shows: which agent ran, what tools it called, what round it's in, and what decision it made.
 
@@ -206,11 +206,11 @@ assessment1-war-room/
 
 ## Tech Stack
 
-- **LangGraph** — Graph-based agent orchestration with conditional loops
-- **LangChain** — LLM integration and tool framework
-- **Azure OpenAI (GPT-4.1-mini)** — Agent reasoning
-- **Pandas + SciPy** — Statistical analysis (trends, anomalies, correlations)
-- **NLTK VADER** — Rule-based sentiment analysis
-- **Plotly** — Interactive visualizations
-- **Streamlit** — Web dashboard
-- **Docker** — Containerized deployment
+- **LangGraph** - Graph-based agent orchestration with conditional loops
+- **LangChain** - LLM integration and tool framework
+- **Azure OpenAI (GPT-4.1-mini)** - Agent reasoning
+- **Pandas + SciPy** - Statistical analysis (trends, anomalies, correlations)
+- **NLTK VADER** - Rule-based sentiment analysis
+- **Plotly** - Interactive visualizations
+- **Streamlit** - Web dashboard
+- **Docker** - Containerized deployment

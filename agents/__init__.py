@@ -1,5 +1,5 @@
 """
-Agents module — each file defines one war room participant.
+Agents module - each file defines one war room participant.
 
 HOW AN AGENT WORKS:
 1. It receives the shared state (the whiteboard)

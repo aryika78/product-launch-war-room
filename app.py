@@ -6,17 +6,17 @@ HOW TO RUN:
 
 WHAT THIS DOES:
 - Provides a visual dashboard showing the war room results
-- Tab 1: Metrics Overview — interactive Plotly charts for each metric
-- Tab 2: User Feedback — sentiment breakdown + feedback table
-- Tab 3: War Room Decision — final decision, risk register, action plan
-- Tab 4: Agent Reports — individual agent analyses
-- Tab 5: Trace Log — step-by-step log of what happened
+- Tab 1: Metrics Overview - interactive Plotly charts for each metric
+- Tab 2: User Feedback - sentiment breakdown + feedback table
+- Tab 3: War Room Decision - final decision, risk register, action plan
+- Tab 4: Agent Reports - individual agent analyses
+- Tab 5: Trace Log - step-by-step log of what happened
 
 WHY STREAMLIT:
 - Turns a Python script into a web app with zero frontend code
 - st.plotly_chart() renders Plotly charts natively
 - st.json() renders JSON beautifully
-- The assessment says "UI is optional" — having one is a big bonus
+- The assessment says "UI is optional" - having one is a big bonus
 """
 
 import json
@@ -34,7 +34,7 @@ from config import (
 
 # --- Page Config ---
 st.set_page_config(
-    page_title="War Room — Launch Decision",
+    page_title="War Room - Launch Decision",
     page_icon="🎯",
     layout="wide",
 )
@@ -101,7 +101,7 @@ def main():
 
     # --- Header ---
     st.title("Product Launch War Room")
-    st.caption("Multi-Agent Decision System — Powered by LangGraph")
+    st.caption("Multi-Agent Decision System - Powered by LangGraph")
 
     # --- Top Summary ---
     col1, col2, col3, col4 = st.columns(4)

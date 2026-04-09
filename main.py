@@ -34,19 +34,19 @@ def setup_logging():
     """
     Set up logging so we can see what each agent is doing.
 
-    WHY: The assessment requires "traceability — logs/traces showing agent steps."
+    WHY: The assessment requires "traceability - logs/traces showing agent steps."
     We log to both the console (so you can see it live) and a file (for the submission).
     """
     logger = logging.getLogger("war_room")
     logger.setLevel(logging.INFO)
 
-    # Console handler — you see this while running
+    # Console handler - you see this while running
     console_handler = logging.StreamHandler(sys.stdout)
     console_handler.setLevel(logging.INFO)
     console_fmt = logging.Formatter("[%(asctime)s] %(name)s | %(message)s", datefmt="%H:%M:%S")
     console_handler.setFormatter(console_fmt)
 
-    # File handler — saved for the submission
+    # File handler - saved for the submission
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     file_handler = logging.FileHandler(TRACE_LOG_FILE, mode="w", encoding="utf-8")
     file_handler.setLevel(logging.DEBUG)
@@ -153,7 +153,7 @@ def main():
     logger = setup_logging()
 
     print("\n" + "=" * 70)
-    print("   PRODUCT LAUNCH WAR ROOM — Multi-Agent Decision System")
+    print("   PRODUCT LAUNCH WAR ROOM - Multi-Agent Decision System")
     print(f"   Scenario: {args.scenario}")
     print("=" * 70 + "\n")
 

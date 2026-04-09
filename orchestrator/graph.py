@@ -1,5 +1,5 @@
 """
-LangGraph workflow — the brain of the war room.
+LangGraph workflow - the brain of the war room.
 
 THIS IS THE MOST IMPORTANT FILE. Here's what it does:
 
@@ -9,10 +9,10 @@ THIS IS THE MOST IMPORTANT FILE. Here's what it does:
 4. Compiles the FINAL DECISION
 
 HOW LANGGRAPH WORKS (simple explanation):
-- You create a "StateGraph" — it's like a flowchart
-- You add "nodes" — each node is a function (our agent functions)
-- You add "edges" — connections between nodes (who runs after whom)
-- You can add "conditional edges" — branches based on conditions (if confidence < 60, loop back)
+- You create a "StateGraph" - it's like a flowchart
+- You add "nodes" - each node is a function (our agent functions)
+- You add "edges" - connections between nodes (who runs after whom)
+- You can add "conditional edges" - branches based on conditions (if confidence < 60, loop back)
 - When you "compile" the graph, it becomes a runnable app
 
 THE FLOW:
@@ -48,7 +48,7 @@ def should_loop_or_decide(state: WarRoomState) -> str:
     - This simulates a real war room where someone says "I'm not convinced, let's look again"
 
     Returns:
-        "loop_back" or "synthesize" — LangGraph uses this to pick the next node
+        "loop_back" or "synthesize" - LangGraph uses this to pick the next node
     """
     confidence = state.get("confidence_score", 0)
     current_round = state.get("round_number", 1)
@@ -107,7 +107,7 @@ def build_war_room_graph() -> StateGraph:
 
     # 2. After Data Analyst, run PM, Marketing, and SRE IN PARALLEL
     # HOW: When one node has edges to multiple nodes, LangGraph runs them simultaneously
-    # WHY: These 3 agents are independent — they each read data_analyst_report
+    # WHY: These 3 agents are independent - they each read data_analyst_report
     # but don't need each other's output. Running in parallel saves ~40 seconds.
     workflow.add_edge("data_analyst", "pm")
     workflow.add_edge("data_analyst", "marketing")

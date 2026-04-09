@@ -1,5 +1,5 @@
 """
-Risk/Critic Agent — the skeptic in the war room.
+Risk/Critic Agent - the skeptic in the war room.
 
 WHAT IT DOES:
 - Reads ALL other agents' reports
@@ -9,7 +9,7 @@ WHAT IT DOES:
 
 WHY THIS AGENT IS CRITICAL:
 This is the agent that prevents groupthink. In a real war room, if everyone says
-"it's fine, let's proceed" — the critic says "wait, what about X? You're ignoring Y."
+"it's fine, let's proceed" - the critic says "wait, what about X? You're ignoring Y."
 This agent also controls the confidence score, which determines if we loop back for
 another round of analysis. If it's not convinced, everyone goes back to the whiteboard.
 
@@ -58,7 +58,7 @@ def run_risk_agent(state: dict) -> dict:
 Your SOLE JOB is to be skeptical and find problems. You are the devil's advocate.
 
 Your responsibilities:
-1. Challenge each agent's conclusions — are they backed by evidence?
+1. Challenge each agent's conclusions - are they backed by evidence?
 2. Identify risks that others missed or downplayed
 3. Check for logical inconsistencies between agent reports
 4. Demand additional evidence where conclusions are weak
@@ -95,7 +95,7 @@ CONFIDENCE SCORING RULES:
 - If metrics are volatile or zigzagging (improving one day, degrading the next) → LOW confidence
 - If some metrics say "go" and others say "stop" → LOW confidence
 - If there are data gaps, missing context, or too few data points → LOW confidence
-- Agent consensus alone does NOT mean high confidence — the DATA must support the conclusion
+- Agent consensus alone does NOT mean high confidence - the DATA must support the conclusion
 - Only give confidence above 75 if the data clearly and consistently points in one direction
 - If this is round 2+ and agents addressed your challenges with deeper analysis, you may increase confidence"""),
         HumanMessage(content=f"""Review all agent reports and challenge their conclusions (Round {round_num}):
@@ -120,7 +120,7 @@ Provide your risk assessment as JSON."""),
 
     votes = {"risk": report.get("vote", "Roll Back")}
 
-    # Extract confidence score — this controls the debate loop!
+    # Extract confidence score - this controls the debate loop!
     confidence = report.get("confidence", 50)
 
     logger.info(f"Risk report generated (Round {round_num}): vote = {votes['risk']}, confidence = {confidence}%")

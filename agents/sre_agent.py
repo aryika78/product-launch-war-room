@@ -1,5 +1,5 @@
 """
-SRE/Engineering Agent — the technical expert in the war room.
+SRE/Engineering Agent - the technical expert in the war room.
 
 WHAT IT DOES:
 - Focuses on system health: crash rate, API latency, error rate
@@ -13,7 +13,7 @@ In a real war room, when the PM says "should we pause?", the engineer says:
 but we lose the database migration. If we proceed, we need a hotfix in 4 hours."
 This practical engineering perspective is what makes the decision actionable.
 
-SRE = Site Reliability Engineer — the person responsible for keeping systems running.
+SRE = Site Reliability Engineer - the person responsible for keeping systems running.
 """
 
 import json

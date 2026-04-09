@@ -1,10 +1,10 @@
-# Release Notes — v2.5.0 "Smart Dashboard"
+# Release Notes - v2.5.0 "Smart Dashboard"
 
 ## Release Date
 March 29, 2026
 
 ## Feature Summary
-Version 2.5.0 introduces the **Smart Dashboard** — a redesigned main interface that provides
+Version 2.5.0 introduces the **Smart Dashboard** - a redesigned main interface that provides
 personalized insights, streamlined navigation, and a new workflow automation feature. The goal
 is to improve user engagement and reduce time-to-task-completion.
 

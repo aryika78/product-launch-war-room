@@ -1,5 +1,5 @@
 """
-Decision Synthesizer Agent — the final decision maker in the war room.
+Decision Synthesizer Agent - the final decision maker in the war room.
 
 WHAT IT DOES:
 - Reads ALL agent reports and their individual votes
@@ -9,7 +9,7 @@ WHAT IT DOES:
 
 WHY THIS AGENT EXISTS:
 In a real war room, someone has to make the FINAL CALL. Even when agents disagree,
-a decision must be made. The Synthesizer doesn't just count votes — it weighs them:
+a decision must be made. The Synthesizer doesn't just count votes - it weighs them:
 - Risk/Critic and SRE votes count more (safety-critical perspectives)
 - It explains WHY it sided with certain agents over others
 - It compiles the action plan with specific owners and deadlines
@@ -48,7 +48,7 @@ def run_synthesizer_agent(state: dict) -> dict:
     votes = state.get("agent_votes", {})
 
     messages = [
-        SystemMessage(content="""You are the Decision Synthesizer — the final authority in the war room.
+        SystemMessage(content="""You are the Decision Synthesizer - the final authority in the war room.
 Your job is to:
 1. Review all agent reports and their votes
 2. Resolve disagreements with clear reasoning
@@ -62,7 +62,7 @@ VOTING WEIGHTS:
 - PM: 1.0x weight (product perspective)
 - Marketing: 0.8x weight (perception, less critical for safety)
 
-You must produce the EXACT JSON structure below — this is the final deliverable:
+You must produce the EXACT JSON structure below - this is the final deliverable:
 {
   "decision": "Proceed / Pause / Roll Back",
   "rationale": {
@@ -112,7 +112,7 @@ You must produce the EXACT JSON structure below — this is the final deliverabl
   "debate_rounds": number
 }
 
-Be decisive. Don't hedge — pick Proceed, Pause, or Roll Back and defend it clearly."""),
+Be decisive. Don't hedge - pick Proceed, Pause, or Roll Back and defend it clearly."""),
         HumanMessage(content=f"""Synthesize the final war room decision:
 
 ALL AGENT REPORTS:

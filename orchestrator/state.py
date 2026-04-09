@@ -69,7 +69,7 @@ class WarRoomState(TypedDict):
     feedback_data: list[dict]   # Raw user feedback loaded from JSON
     release_notes: str          # Feature description and known issues
 
-    # === AGENT REPORTS (each agent fills in their OWN section — no conflict) ===
+    # === AGENT REPORTS (each agent fills in their OWN section - no conflict) ===
     data_analyst_report: Optional[dict]
     pm_report: Optional[dict]
     marketing_report: Optional[dict]

@@ -1,9 +1,9 @@
 """
-Correlation analysis tool — finds relationships between metrics.
+Correlation analysis tool - finds relationships between metrics.
 
 WHY THIS IS USEFUL:
 If crash_rate goes UP and support_tickets also go UP at the same time,
-they're "correlated" — meaning one might be causing the other.
+they're "correlated" - meaning one might be causing the other.
 This helps the agents understand cause-and-effect, not just individual metrics.
 
 WHAT'S CORRELATION?

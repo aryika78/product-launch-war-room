@@ -1,5 +1,5 @@
 """
-Product Manager (PM) Agent — the decision framer in the war room.
+Product Manager (PM) Agent - the decision framer in the war room.
 
 WHAT IT DOES:
 - Reads the release notes (what was launched and why)
@@ -66,7 +66,7 @@ You must produce a JSON report:
   "confidence": number (0-100)
 }
 
-Think like a PM: balance user value against risk. Don't just look at numbers —
+Think like a PM: balance user value against risk. Don't just look at numbers -
 consider the STORY the data tells about user experience."""),
         HumanMessage(content=f"""Evaluate this product launch (Round {round_num}):
 
@@ -88,7 +88,7 @@ Provide your PM assessment as JSON."""),
     except json.JSONDecodeError:
         report = {"raw_response": response.content, "parse_error": True}
 
-    # Only return THIS agent's vote — the reducer merges all votes
+    # Only return THIS agent's vote - the reducer merges all votes
     votes = {"pm": report.get("vote", "Pause")}
 
     logger.info(f"PM report generated (Round {round_num}): vote = {votes['pm']}")

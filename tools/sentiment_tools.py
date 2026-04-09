@@ -4,7 +4,7 @@ Sentiment analysis tool using VADER (Valence Aware Dictionary and sEntiment Reas
 WHY VADER and not just asking the LLM?
 - VADER is a rule-based sentiment analyzer specifically designed for social media text
 - It's deterministic: same input = same output every time (LLMs can vary)
-- It's free — no API calls needed
+- It's free - no API calls needed
 - It shows the evaluators you know NLP tools beyond just prompting
 
 HOW VADER WORKS (simple explanation):

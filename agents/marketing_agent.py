@@ -1,5 +1,5 @@
 """
-Marketing/Comms Agent — the perception manager in the war room.
+Marketing/Comms Agent - the perception manager in the war room.
 
 WHAT IT DOES:
 - Calls the analyze_sentiment() tool on user feedback

@@ -67,7 +67,7 @@ def generate_metric_chart(metric_name: str, values: list[float], dates: list[str
     # Styling
     display_name = metric_name.replace("_", " ").title()
     fig.update_layout(
-        title=f"{display_name} — 10 Day Trend",
+        title=f"{display_name} - 10 Day Trend",
         xaxis_title="Date",
         yaxis_title=display_name,
         template="plotly_white",

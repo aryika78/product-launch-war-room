@@ -1,5 +1,5 @@
 """
-Data Analyst Agent — the numbers person in the war room.
+Data Analyst Agent - the numbers person in the war room.
 
 WHAT IT DOES:
 - Takes the raw metrics CSV data
@@ -9,8 +9,8 @@ WHAT IT DOES:
 
 WHY IT RUNS FIRST:
 Other agents need the data analysis before they can do their jobs.
-The PM needs to know "is our success criteria met?" — that requires numbers.
-The Marketing agent needs to know "how bad is it?" — also needs numbers.
+The PM needs to know "is our success criteria met?" - that requires numbers.
+The Marketing agent needs to know "how bad is it?" - also needs numbers.
 """
 
 import json
@@ -36,7 +36,7 @@ def run_data_analyst(state: dict) -> dict:
     4. Returns the analysis report to be added to the state
     """
     round_num = state.get("round_number", 1)
-    # Only collect NEW trace entries — the reducer in state.py handles merging
+    # Only collect NEW trace entries - the reducer in state.py handles merging
     trace = [f"[ROUND {round_num}] Data Analyst starting analysis..."]
 
     metrics_data = state["metrics_data"]
@@ -83,7 +83,7 @@ def run_data_analyst(state: dict) -> dict:
     risk_feedback = ""
     if round_num > 1 and state.get("risk_report"):
         risk_feedback = (
-            "\n\nIMPORTANT — The Risk Agent had concerns in the previous round:\n"
+            "\n\nIMPORTANT - The Risk Agent had concerns in the previous round:\n"
             + json.dumps(state["risk_report"].get("challenges", []), indent=2)
             + "\nAddress these concerns with deeper analysis."
         )
@@ -112,7 +112,7 @@ You must produce a JSON report with this structure:
   "confidence": number (0-100)
 }
 
-Be precise. Reference actual numbers. Do not sugarcoat — if metrics are bad, say so clearly."""),
+Be precise. Reference actual numbers. Do not sugarcoat - if metrics are bad, say so clearly."""),
         HumanMessage(content=f"""Analyze these product launch metrics (Round {round_num}):
 
 TOOL RESULTS:
